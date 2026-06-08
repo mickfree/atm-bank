@@ -1,0 +1,5 @@
+# Archivos que no deben ser versionados
+accounts.json
+atm_security.log
+__pycache__/
+.venv/
